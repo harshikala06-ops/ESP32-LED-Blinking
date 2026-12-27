@@ -1,6 +1,17 @@
 # ESP32 LED Blinking Project
 
 ## Project Overview
+
+A beginner-level Embedded Systems project using ESP32 GPIO programming to control an LED.
+
+## Objective
+
+To understand GPIO configuration, digital output operations and time-delay functions using Embedded C/C++.
+
+
+# ESP32 LED Blinking Project
+
+## Project Overview
 A beginner-level Embedded Systems project using ESP32 GPIO programming to control an LED.
 
 ## Objective
