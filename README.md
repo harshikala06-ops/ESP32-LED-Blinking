@@ -1,5 +1,3 @@
-# ESP32-LED-PushButton-Controller
-Beginner Embedded Systems project using ESP32 GPIO and push button interfacing.
 # ESP32 LED Blinking Project
 
 ## Project Overview
